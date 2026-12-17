@@ -26,7 +26,7 @@ on:
       - 'src/__tests__/swiftpm-test.ts'
 jobs:
   ios-build:
-    runs-on: macos-latest
+    runs-on: macarm-macos-26-parity
     steps:
       - uses: actions/checkout@v4
         with:
@@ -52,7 +52,7 @@ jobs:
         run: xcodebuild -scheme ReactTestApp -workspace RNSACExample.xcworkspace ONLY_ACTIVE_ARCH=NO -sdk iphonesimulator -configuration Debug
         working-directory: example/ios
   ios-build-fabric:
-    runs-on: macos-latest
+    runs-on: macarm-macos-26-parity
     steps:
       - uses: actions/checkout@v4
         with:
